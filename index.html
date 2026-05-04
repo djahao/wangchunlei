@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>订单拨号表</title>
+<style>
+body{font-size:16px;padding:10px;}
+table{width:100%;border-collapse:collapse;}
+th,td{border:1px solid #ccc;padding:10px;text-align:center;}
+th{background:#f0f0f0;}
+a{color:#0066cc;text-decoration:none;font-weight:bold;}
+
+/* 默认状态：绿色 */
+.status{background:#d4edda;color:#000;font-weight:bold;}
+
+/* 已拨打：红色 */
+.status.done{background:#f8d7da;color:#000;}
+</style>
+<script>
+function makeCall(el, phone) {
+    // 点击后变红色 + 显示已拨打
+    el.parentNode.className = "status done";
+    el.innerText = "已拨打";
+    window.location.href = "tel:" + phone;
+}
+</script>
+</head>
+<body>
+<h3>订单拨号列表</h3>
+<table>
+<tr>
+  <th>序号</th>
+  <th>订单号</th>
+  <th>手机号</th>
+  <th>状态</th>
+</tr>
+
+<tr>
+  <td>1</td>
+  <td>6952245686658340761</td>
+  <td>15781203895,9615</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'15781203895,9615')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>2</td>
+  <td>6952265776282014943</td>
+  <td>17834521787,4583</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17834521787,4583')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>3</td>
+  <td>6952256616264636020</td>
+  <td>17201929284,4767</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201929284,4767')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>4</td>
+  <td>6925784583235927073</td>
+  <td>17201917475,6185</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201917475,6185')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>5</td>
+  <td>6925766650660224807</td>
+  <td>17201927838,6586</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201927838,6586')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>6</td>
+  <td>6925768615904968307</td>
+  <td>17200970034,1144</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17200970034,1144')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>7</td>
+  <td>6952261133263770860</td>
+  <td>17201939101,2718</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201939101,2718')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>8</td>
+  <td>6925782515118407526</td>
+  <td>17201961092,5341</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201961092,5341')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>9</td>
+  <td>6925780122509278754</td>
+  <td>15782122499,7582</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'15782122499,7582')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>10</td>
+  <td>6925764520391966021</td>
+  <td>17804445850,5430</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17804445850,5430')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>11</td>
+  <td>6925773203287539581</td>
+  <td>17834575594,9163</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17834575594,9163')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>12</td>
+  <td>6952265778040477092</td>
+  <td>17804443507,9367</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17804443507,9367')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>13</td>
+  <td>6952254192976139834</td>
+  <td>17804462327,7690</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17804462327,7690')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>14</td>
+  <td>6925780245343796387</td>
+  <td>15782797998,6716</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'15782797998,6716')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>15</td>
+  <td>6952269704731170421</td>
+  <td>15781206039,6852</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'15781206039,6852')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>16</td>
+  <td>6952256743126013621</td>
+  <td>17201964939,6402</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201964939,6402')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>17</td>
+  <td>6925770984507736002</td>
+  <td>17201928148,0488</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201928148,0488')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>18</td>
+  <td>6952269726968714307</td>
+  <td>17201977282,1494</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17201977282,1494')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>19</td>
+  <td>6952268040290374953</td>
+  <td>17834550041,6137</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'17834550041,6137')">一键拨号</a>
+  </td>
+</tr>
+
+<tr>
+  <td>20</td>
+  <td>6925781934770650132</td>
+  <td>15781078193,8370</td>
+  <td class="status">
+    <a href="javascript:;" onclick="makeCall(this,'15781078193,8370')">一键拨号</a>
+  </td>
+</tr>
+
+</table>
+</body>
+</html>
